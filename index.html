@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Món Quà Tri Ân Dành Tặng Thuy Nguyen | Hiếu Tử Tế</title>
+  <meta name="description" content="Website quà tặng kỷ niệm 6 Trang Lộc dành tặng Thuy Nguyen, thiết kế và trao tặng bởi Đỗ Hiếu (Hiếu Tử Tế)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Audio Element -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/audio/background-music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Welcome Overlay (Thiệp Mở Đầu) -->
+  <div id="welcomeOverlay" class="welcome-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="welcome-card">
+      <div class="welcome-ornament" aria-hidden="true">✦ ❖ ✦</div>
+      <p class="welcome-kicker">Món Quà Tri Ân Đặc Biệt</p>
+      <h1 id="welcomeTitle" class="welcome-title">Thân Tặng <span>Thuy Nguyen</span></h1>
+      <div class="welcome-avatar-ring">
+        <img src="assets/images/avatar.jpg" alt="Ảnh đại diện Thuy Nguyen" class="welcome-avatar" />
+      </div>
+      <p class="welcome-message">
+        Một cuốn thiệp số nhỏ mang theo những dấu ấn đẹp đẽ, niềm tự hào nghề truyền thống và lời chúc bình an gửi từ người bạn <strong>Đỗ Hiếu (Hiếu Tử Tế)</strong>.
+      </p>
+      <p class="welcome-music-note">♪ Nhạc nền: <em>Nothing's Gonna Change My Love for You</em></p>
+      <button id="openGiftBtn" class="btn-open-gift" type="button">
+        <span>Chạm Để Mở Món Quà</span>
+        <span class="btn-sparkle" aria-hidden="true">✦</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Top Sticky Header & Reading Toolbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">❖</span>
+        <span class="brand-name">Quà Tặng Thuy Nguyen</span>
+      </div>
+
+      <nav class="page-nav" aria-label="Điều hướng 6 Trang Lộc">
+        <button class="nav-pill active" data-page="1" type="button">1. Chân Dung</button>
+        <button class="nav-pill" data-page="2" type="button">2. Hành Trình</button>
+        <button class="nav-pill" data-page="3" type="button">3. Đam Mê</button>
+        <button class="nav-pill" data-page="4" type="button">4. Kỷ Niệm</button>
+        <button class="nav-pill" data-page="5" type="button">5. Lời Chúc</button>
+        <button class="nav-pill" data-page="6" type="button">6. Kết Nối</button>
+      </nav>
+
+      <div class="toolbar-controls">
+        <div class="font-controls" role="group" aria-label="Điều chỉnh cỡ chữ">
+          <button id="fontDecBtn" class="tool-btn" type="button" title="Giảm cỡ chữ" aria-label="Giảm cỡ chữ">A-</button>
+          <button id="fontIncBtn" class="tool-btn" type="button" title="Tăng cỡ chữ" aria-label="Tăng cỡ chữ">A+</button>
+        </div>
+        <button id="musicToggleBtn" class="tool-btn music-btn" type="button" title="Bật/Tắt nhạc nền" aria-label="Bật hoặc tắt nhạc nền">
+          <span class="music-icon" aria-hidden="true">♪</span>
+          <span class="music-label">Nhạc: Tắt</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main 6-Page Lộc Book Container -->
+  <main class="main-container" id="mainContent">
+
+    <!-- TRANG 1: CHÀO ĐÓN & CHÂN DUNG TỎA SÁNG -->
+    <section class="gift-page active" id="page-1" data-page="1" aria-label="Trang 1: Chào Đón và Chân Dung Tỏa Sáng">
+      <div class="hero-card">
+        <div class="cover-wrapper">
+          <img src="assets/images/cover.jpg" alt="Ảnh bìa tranh khảm ốc đỏ và tranh gỗ mỹ nghệ của Thuy Nguyen" class="cover-img" />
+          <div class="cover-gradient"></div>
+          <span class="page-badge">Trang 1 / 6 • Chào Đón &amp; Chân Dung</span>
+        </div>
+
+        <div class="profile-hero-body">
+          <div class="avatar-frame">
+            <img src="assets/images/avatar.jpg" alt="Chân dung gia đình Thuy Nguyen" class="profile-avatar" />
+          </div>
+          <p class="hero-subtitle">Trân trọng giới thiệu chân dung tỏa sáng</p>
+          <h2 class="hero-name">Thuy Nguyen</h2>
+          <p class="hero-handle">@thuy.nguyen.575004 • Ứng Hòa – Phú Xuyên, Hà Nội</p>
+
+          <blockquote class="hero-quote">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            Chuyên tranh khảm ốc đỏ đẹp và tranh đục vi tính kênh bong — gửi trọn tâm huyết vào từng đường nét để gìn giữ tinh hoa nghề truyền thống Việt.
+            <span class="quote-mark" aria-hidden="true">”</span>
+          </blockquote>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">✦</span>
+              <div>
+                <strong>Tổ Ấm Hạnh Phúc</strong>
+                <span>Gia đình sum vầy, bình an và đầy yêu thương</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">❖</span>
+              <div>
+                <strong>Tinh Hoa Nghề Khảm</strong>
+                <span>Đồ Gỗ Đánh Thúy – Làng nghề Chuôn Ngọ</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">❀</span>
+              <div>
+                <strong>Dấu Ấn Học Trò</strong>
+                <span>Cựu học sinh THPT Ứng Hòa B, Hà Nội</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG 2: DẤU ẤN & HÀNH TRÌNH SỐNG -->
+    <section class="gift-page" id="page-2" data-page="2" aria-label="Trang 2: Dấu Ấn và Hành Trình Sống">
+      <div class="section-header">
+        <span class="section-kicker">Trang 2 / 6 • Dấu Ấn &amp; Hành Trình Sống</span>
+        <h2 class="section-title">Nét Đẹp Của Sự Bền Bỉ &amp; Tận Tâm</h2>
+        <p class="section-lead">
+          Mỗi chặng đường đi qua đều in dấu sự chỉn chu, tình yêu quê hương và niềm tự hào về những giá trị bền lâu mà <strong>Thuy Nguyen</strong> đang vun đắp mỗi ngày.
+        </p>
+      </div>
+
+      <div class="three-col-grid">
+        <article class="info-card">
+          <div class="card-icon" aria-hidden="true">🎓</div>
+          <h3>Cội Nguồn &amp; Học Vấn</h3>
+          <p>
+            Trưởng thành từ mái trường <strong>THPT Ứng Hòa B</strong> (Hà Nội) — mảnh đất giàu truyền thống hiếu học, nghĩa tình và đậm đà bản sắc văn hóa xứ Đoài – đồng bằng Bắc Bộ.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon" aria-hidden="true">🪵</div>
+          <h3>Sự Nghiệp &amp; Làng Nghề</h3>
+          <p>
+            Gắn bó cùng <strong>Đồ Gỗ Đánh Thúy</strong> tại làng nghề khảm trai truyền thống <strong>Chuôn Ngọ, Phú Xuyên, Hà Nội</strong> — chuyên chế tác tranh khảm ốc đỏ siêu kỹ và tranh đục kênh bong tinh xảo.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon" aria-hidden="true">🌿</div>
+          <h3>Giá Trị Sống Lan Tỏa</h3>
+          <p>
+            Trân trọng chữ <em>Phúc – Lộc – Thọ</em>, giữ gìn nếp nhà ấm êm và lan tỏa vẻ đẹp truyền thống vào từng không gian sống của bao gia đình Việt.
+          </p>
+        </article>
+      </div>
+
+      <div class="journey-banner">
+        <div class="journey-banner-content">
+          <h3>Hành Trình Giữ Lửa Tinh Hoa</h3>
+          <p>
+            Giữa nhịp sống hiện đại hối hả, việc kiên nhẫn chọn từng mảnh ốc xà cừ lấp lánh, chăm chút từng nét gỗ đục chạm không chỉ là công việc mưu sinh, mà còn là cách <strong>Thuy Nguyen</strong> kể lại câu chuyện văn hóa, đạo lý "Uống nước nhớ nguồn" và sự ấm no cho muôn nhà.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG 3: ĐAM MÊ & SỞ THÍCH -->
+    <section class="gift-page" id="page-3" data-page="3" aria-label="Trang 3: Đam Mê và Sở Thích">
+      <div class="section-header">
+        <span class="section-kicker">Trang 3 / 6 • Đam Mê &amp; Sở Thích</span>
+        <h2 class="section-title">Những Niềm Vui Giản Dị Mà Sâu Sắc</h2>
+        <p class="section-lead">
+          Từ những bức ảnh chia sẻ trên trang cá nhân, hiện lên hình ảnh một người yêu cái đẹp truyền thống, nâng niu tổ ấm và luôn tìm thấy niềm vui trong sự tinh tế của cuộc sống.
+        </p>
+      </div>
+
+      <div class="six-card-grid">
+        <article class="passion-card">
+          <span class="passion-num">01</span>
+          <h3>Nghệ Thuật Khảm Ốc Đỏ</h3>
+          <p>Say mê ánh sắc ngũ sắc tự nhiên của vỏ ốc xà cừ, nơi mỗi mảnh ghép nhỏ bé tạo nên một bức họa sống động vượt thời gian.</p>
+        </article>
+
+        <article class="passion-card">
+          <span class="passion-num">02</span>
+          <h3>Gỗ Mỹ Nghệ &amp; Đục Kênh Bong</h3>
+          <p>Yêu thích vẻ đẹp mộc mạc, sang trọng của thớ gỗ tự nhiên được thổi hồn qua từng đường chạm khắc sắc nét.</p>
+        </article>
+
+        <article class="passion-card">
+          <span class="passion-num">03</span>
+          <h3>Văn Hóa &amp; Thư Pháp Việt</h3>
+          <p>Trân quý những bức tranh Bách Phúc, Tứ Quý, Đồng Quê và Vinh Quy Bái Tổ — nơi hội tụ lời chúc an lành và chiều sâu nhân sinh.</p>
+        </article>
+
+        <article class="passion-card">
+          <span class="passion-num">04</span>
+          <h3>Hạnh Phúc Gia Đình Sum Vầy</h3>
+          <p>Lấy gia đình làm điểm tựa yêu thương, nâng niu từng khoảnh khắc đoàn tụ rạng rỡ bên người thân yêu.</p>
+        </article>
+
+        <article class="passion-card">
+          <span class="passion-num">05</span>
+          <h3>Gìn Giữ Hồn Quê Bắc Bộ</h3>
+          <p>Tự hào về gốc rễ Ứng Hòa – Phú Xuyên, mang hình ảnh cây đa, giếng nước, sân đình vào từng tác phẩm nghệ thuật.</p>
+        </article>
+
+        <article class="passion-card">
+          <span class="passion-num">06</span>
+          <h3>Chia Sẻ &amp; Kết Nối Chân Thành</h3>
+          <p>Lưu giữ những thành quả lao động đẹp nhất trên Facebook để sẻ chia niềm vui nghề nghiệp với bạn bè và khách quý gần xa.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TRANG 4: NHỮNG KHOẢNH KHẮC ĐÁNG NHỚ -->
+    <section class="gift-page" id="page-4" data-page="4" aria-label="Trang 4: Những Khoảnh Khắc Đáng Nhớ">
+      <div class="section-header">
+        <span class="section-kicker">Trang 4 / 6 • Những Khoảnh Khắc Đáng Nhớ</span>
+        <h2 class="section-title">9 Dấu Ấn Nghệ Thuật &amp; Kỷ Niệm Tiêu Biểu</h2>
+        <p class="section-lead">
+          Chạm vào từng khung ảnh để chiêm ngưỡng trọn vẹn vẻ đẹp tinh xảo và câu chuyện cảm xúc đằng sau mỗi tác phẩm của <strong>Thuy Nguyen</strong>.
+        </p>
+      </div>
+
+      <div class="memory-grid" id="memoryGrid">
+        <!-- Populated cleanly from script.js using local assets/images/memory-01..09.jpg -->
+      </div>
+    </section>
+
+    <!-- TRANG 5: LỜI CHÚC TRI ÂN CHÂN THÀNH -->
+    <section class="gift-page" id="page-5" data-page="5" aria-label="Trang 5: Lời Chúc Tri Ân Chân Thành">
+      <div class="letter-paper">
+        <div class="letter-seal" aria-hidden="true">❖</div>
+        <span class="section-kicker">Trang 5 / 6 • Lời Chúc Tri Ân Chân Thành</span>
+        <h2 class="letter-title">Thư Gửi Người Bạn Quý Thuy Nguyen</h2>
+
+        <div class="letter-body">
+          <p>Thân gửi <strong>Thuy Nguyen</strong>,</p>
+          <p>
+            Trong dòng chảy hối hả của cuộc sống, thật trân quý khi được quen biết và dõi theo một người luôn bền bỉ giữ gìn vẻ đẹp truyền thống, nâng niu từng tác phẩm nghệ thuật bằng cả tâm huyết và giữ cho mái ấm gia đình luôn ngập tràn tiếng cười.
+          </p>
+
+          <div class="poem-box">
+            <p>
+              Ốc đỏ ngời sáng nét quê xưa,<br />
+              Bàn tay khéo léo dệt nắng mưa.<br />
+              Chữ Phúc an lành nâng nếp tổ,<br />
+              Đường đời thong thả, lộc thêm vừa.<br /><br />
+              Chúc bạn tâm an, người luôn khỏe,<br />
+              Gia đạo sum vầy, mãi thắm tươi.<br />
+              Mỗi sớm bình minh thêm rạng rỡ,<br />
+              Vạn sự hanh thông, trọn nụ cười!
+            </p>
+          </div>
+
+          <p>
+            Với tâm niệm <em>“Biết đủ – Biết ơn – Sống tử tế – Cho đi giá trị”</em>, xin gửi tặng bạn trang kỷ niệm nhỏ này như một lời chúc sức khỏe dồi dào, tinh thần luôn thư thái, công việc <strong>Đồ Gỗ Đánh Thúy</strong> ngày càng hưng thịnh và gia đình mãi bình an, hạnh phúc.
+          </p>
+        </div>
+
+        <div class="letter-signature">
+          <p class="sig-closing">Trân trọng và mến chúc,</p>
+          <p class="sig-name">Người bạn Đỗ Hiếu (Hiếu Tử Tế)</p>
+          <p class="sig-motto">Biết đủ – Biết ơn – Sống tử tế – Cho đi giá trị</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG 6: KẾT NỐI FACEBOOK & LỜI HẸN -->
+    <section class="gift-page" id="page-6" data-page="6" aria-label="Trang 6: Kết Nối Facebook và Lời Hẹn">
+      <div class="connect-card">
+        <span class="section-kicker">Trang 6 / 6 • Kết Nối &amp; Lời Hẹn</span>
+        <div class="connect-avatar-wrap">
+          <img src="assets/images/avatar.jpg" alt="Thuy Nguyen" class="connect-avatar" />
+        </div>
+        <h2 class="section-title">Giữ Mãi Duyên Lành &amp; Kết Nối Yêu Thương</h2>
+        <p class="connect-text">
+          Cảm ơn <strong>Thuy Nguyen</strong> đã ghé thăm và mở món quà nhỏ này. Hẹn gặp lại bạn trong những câu chuyện đẹp, những tác phẩm khảm ốc tinh hoa và những khoảnh khắc bình an trên Facebook nhé!
+        </p>
+
+        <a
+          href="https://web.facebook.com/thuy.nguyen.575004"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-facebook-connect"
+        >
+          <span>Kết Nối Facebook Chính Chủ</span>
+          <span aria-hidden="true">→</span>
+        </a>
+
+        <div class="connect-actions-secondary">
+          <button id="replayGiftBtn" class="btn-secondary" type="button">Xem Lại Từ Trang 1</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Page Stepper -->
+    <div class="page-stepper" aria-label="Chuyển trang trước và trang sau">
+      <button id="prevPageBtn" class="stepper-btn" type="button">← Trang Trước</button>
+      <span id="pageIndicator" class="page-indicator">Trang 1 / 6</span>
+      <button id="nextPageBtn" class="stepper-btn stepper-primary" type="button">Trang Sau →</button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>Món quà kỷ niệm được thiết kế &amp; trao tặng bởi <strong>Hiếu Tử Tế</strong></p>
+  </footer>
+
+  <!-- Lightbox Modal for Page 4 Memories -->
+  <div id="memoryModal" class="memory-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <button id="modalCloseBtn" class="modal-close" type="button" aria-label="Đóng cửa sổ xem ảnh">✕</button>
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-info">
+        <span id="modalTag" class="modal-tag"></span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <div class="modal-nav">
+          <button id="modalPrevBtn" class="modal-nav-btn" type="button">← Ảnh trước</button>
+          <button id="modalNextBtn" class="modal-nav-btn" type="button">Ảnh sau →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
