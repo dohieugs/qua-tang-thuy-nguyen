@@ -29,9 +29,9 @@ const MEMORIES = [
   },
   {
     img: "assets/images/memory-05.jpg",
-    tag: "Kỷ niệm 05 • Dấu Ấn Đồ Gỗ Đánh Thúy",
-    title: "Tranh Khảm Ốc Tùng Hạc Diên Niên – Chuôn Ngọ",
-    desc: "Tác phẩm Tùng Hạc tượng trưng cho sức khỏe dồi dào, trường thọ và sự gắn kết bền lâu — niềm tự hào nghề truyền thống của Đồ Gỗ Đánh Thúy tại làng nghề Chuôn Ngọ, Phú Xuyên, Hà Nội."
+    tag: "Kỷ niệm 05 • Dấu Ấn Đồ Gỗ Oánh Thúy",
+    title: "Tranh Khảm Ốc Tùng Hạc Diên Niên – Chuyên Mỹ",
+    desc: "Tác phẩm Tùng Hạc tượng trưng cho sức khỏe dồi dào, trường thọ và sự gắn kết bền lâu — niềm tự hào nghề truyền thống của Đồ Gỗ Oánh Thúy tại làng nghề Đồng Vinh, Chuyên Mỹ, Phú Xuyên, Hà Nội."
   },
   {
     img: "assets/images/memory-06.jpg",
